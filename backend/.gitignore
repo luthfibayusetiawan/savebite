@@ -1,0 +1,36 @@
+﻿# Environment
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+ServiceAccountJoy.json
+serviceAccountKey.json
+*firebase-adminsdk*.json
+google-services.json
+*ServiceAccount*.json
+*serviceAccount*.json
+
+# Token
+token.txt
+*.token
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local DB & log
+*.db
+*.sqlite3
+*.log
